@@ -1,0 +1,8 @@
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:requireDeviceUnlock="false">
+    <aid-group android:category="other">
+        <!-- AID según documentación oficial de nfc_host_card_emulation -->
+        <!-- A000DADADADADA = [0xA0, 0x00, 0xDA, 0xDA, 0xDA, 0xDA, 0xDA] -->
+        <aid-filter android:name="A000DADADADADA"/>
+    </aid-group>
+</host-apdu-service>

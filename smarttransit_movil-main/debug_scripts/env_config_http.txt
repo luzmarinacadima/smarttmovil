@@ -1,0 +1,19 @@
+# Configuración temporal para .env - Usar Broadcasting HTTP
+# Copiar estas líneas al .env del servidor para testing
+
+# Cambiar a HTTP broadcasting temporalmente
+BROADCAST_DRIVER=reverb
+REVERB_SCHEME=http
+
+# Alternativa: usar log driver para testing
+# BROADCAST_DRIVER=log
+
+# Verificar que estos valores estén configurados
+REVERB_APP_ID=smarttransit
+REVERB_APP_KEY=smarttransitKey123
+REVERB_APP_SECRET=smarttransitSecret456
+REVERB_HOST=208.68.39.86
+REVERB_PORT=8080
+
+# Queue configuration
+QUEUE_CONNECTION=database
